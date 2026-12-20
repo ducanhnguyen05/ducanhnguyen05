@@ -2,7 +2,7 @@
 
 **AI & Software Engineering | Based in Finland**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0B3048?style=flat&logo=firefox&logoColor=white)]([https://ducanhnguyen05.netlify.app/](https://ducanhnguyen05.github.io/myportfolio/)) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ducanh05-nguyen/) [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:ducanh05.nguyen@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0B3048?style=flat&logo=firefox&logoColor=white)](https://ducanhnguyen05.github.io/myportfolio/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ducanh05-nguyen/) [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:ducanh05.nguyen@gmail.com)
 
 ## About me
 
