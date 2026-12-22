@@ -1,0 +1,120 @@
+{
+  "name": "Duc Anh Nguyen",
+  "blocks": ["DUC", "ANH"],
+  "title": "AI & Software Engineer",
+  "location": "Based in Finland",
+  "links": [
+    { "label": "Portfolio", "icon": "line:globe", "url": "https://ducanhnguyen05.github.io/myportfolio/" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/ducanh05-nguyen/" },
+    { "label": "Email", "icon": "line:mail", "url": "mailto:ducanh05.nguyen@gmail.com" }
+  ],
+  "stack": [
+    {
+      "group": "Languages",
+      "tools": [
+        { "name": "Python", "icon": "python" },
+        { "name": "C++", "icon": "cplusplus" },
+        { "name": "TypeScript", "icon": "typescript" },
+        { "name": "JavaScript", "icon": "javascript" }
+      ]
+    },
+    {
+      "group": "AI & machine learning",
+      "tools": [
+        { "name": "PyTorch", "icon": "pytorch" },
+        { "name": "scikit-learn", "icon": "scikitlearn" },
+        { "name": "OpenCV", "icon": "opencv" },
+        { "name": "YOLO", "icon": "yolo" }
+      ]
+    },
+    {
+      "group": "Backend & frontend",
+      "tools": [
+        { "name": "FastAPI", "icon": "fastapi" },
+        { "name": "Django", "icon": "django" },
+        { "name": "React", "icon": "react" },
+        { "name": "Nginx", "icon": "nginx" }
+      ]
+    },
+    {
+      "group": "Databases",
+      "tools": [
+        { "name": "PostgreSQL", "icon": "postgresql" },
+        { "name": "MariaDB", "icon": "mariadb" },
+        { "name": "MongoDB", "icon": "mongodb" },
+        { "name": "Redis", "icon": "redis" }
+      ]
+    },
+    {
+      "group": "DevOps & cloud",
+      "tools": [
+        { "name": "Docker", "icon": "docker" },
+        { "name": "Linux", "icon": "linux" },
+        { "name": "Git", "icon": "git" },
+        { "name": "Azure", "icon": "microsoftazure" }
+      ]
+    },
+    {
+      "group": "Scientific computing & IoT",
+      "tools": [
+        { "name": "Geant4", "icon": "line:atom" },
+        { "name": "HPC", "icon": "line:server" },
+        { "name": "Node-RED", "icon": "nodered" },
+        { "name": "RFID", "icon": "line:rfid" }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "NoSQL Integration with Moodle CodeRunner",
+      "url": "https://github.com/ducanhnguyen05/nosql_cloud/tree/release/v3",
+      "icon": "line:database",
+      "description": "Automated grading for Redis and MongoDB coursework, used by about 80 students across two cohorts. My thesis rebuild cut failing regression cases from 31 to 8.",
+      "tech": "Python, FastAPI, MongoDB, Redis, Docker",
+      "status": "Shipped",
+      "done": true
+    },
+    {
+      "name": "RFID Lab Management",
+      "url": "https://ducanhnguyen05.github.io/myportfolio/#rfid-lab-management",
+      "icon": "line:rfid",
+      "description": "Live tag tracking, inventory and label printing for RoboAI Academy. Used to label 100+ lab items.",
+      "tech": "Django, MariaDB, React, TypeScript",
+      "status": "Shipped",
+      "done": true
+    },
+    {
+      "name": "BIM Intelligence Platform",
+      "url": "https://github.com/ducanhnguyen05/bim-intelligence-platform",
+      "icon": "line:building",
+      "description": "3D building models, site management and material logistics with a locally hosted AI assistant.",
+      "tech": "Django, PostgreSQL, TypeScript, vLLM",
+      "status": "v0.5.0 released, still building",
+      "done": true
+    },
+    {
+      "name": "Electrical Symbol Detection",
+      "url": "https://github.com/ducanhnguyen05/engineering-symbol-recognition",
+      "icon": "line:detect",
+      "description": "Finds symbols in construction drawings with PDF geometry, learned localization and reference matching.",
+      "tech": "PyTorch, YOLOv8, OpenCV, DINOv2",
+      "status": "In progress",
+      "done": false
+    },
+    {
+      "name": "Geant4 XRF Simulation",
+      "url": "https://ducanhnguyen05.github.io/myportfolio/#geant4-xrf-simulation",
+      "icon": "line:atom",
+      "description": "X-ray fluorescence spectra simulated on a supercomputer to build synthetic training data.",
+      "tech": "C++, Geant4, HPC",
+      "status": "Research",
+      "done": false
+    }
+  ],
+  "background": [
+    { "key": "degree", "title": "BEng in Data Engineering, SAMK" },
+    { "key": "work", "title": "Teaching Assistant, SAMK, May to September 2025", "detail": "Built automated grading for NoSQL coursework" },
+    { "key": "academy", "title": "Student, RoboAI Academy", "detail": "Industry projects in BIM, computer vision and RFID" },
+    { "key": "award", "title": "1st place, Smart Production Challenge" }
+  ]
+}
